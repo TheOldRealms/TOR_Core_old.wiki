@@ -1,4 +1,5 @@
 # [Internal Documentation](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Internal-Documentation)
-## [Handling XML files in the Module](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Handling-XML-Files-in-the-Code-Base)
+## XML
+### [Handling XML files in the Module](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Handling-XML-Files-in-the-Code-Base)
 # MB2 Codebase
 # External Modding Tools
