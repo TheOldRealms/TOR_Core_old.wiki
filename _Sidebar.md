@@ -1,6 +1,6 @@
 # [Internal Documentation](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Internal-Documentation)
 ### XML
 #### [Handling XML files in the Module](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Handling-XML-Files-in-the-Code-Base)
-#### [Setting Up Armors in XML]
+#### Setting Up Armors in XML
 # MB2 Codebase
 # External Modding Tools
