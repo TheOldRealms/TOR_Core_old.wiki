@@ -1,6 +1,7 @@
 # Table of Content
 1. [Introduction and Prerequisites](#introduction-and-prerequisites)
 2. [Basic Setup](#basic-setup)
+3. [Understanding the Repository Structure for TOR_Core](#understanding-the-repository-structure-for-tor_core)
 
 # Introduction and Prerequisites
 This tutorial assumes that you have the following for development:
@@ -16,7 +17,7 @@ Some minimal skill in the following will be required:
 # Basic Setup
 
 ## Clone the repositories
-**Download the repos into the {BannerlordRootDirectory}/Modules directory**
+**!!Download the repos into the {BannerlordRootDirectory}/Modules directory!!**
 
 The following repos will be required to run the local development environment:
 * [TOR Core](https://github.com/TheOldRealms/TOR_Core)
@@ -27,3 +28,15 @@ For further information on cloning a repository in GitHub, this tutorial will he
 
 ## Test run the setup
 In Visual Studio, run TOR_Core/CSharpSourceCode/TOR_Core.sln in debug mode and ensure that the game loads with TOR mod fully working as if it were installed from official channels.
+
+# Understanding the Repository Structure for TOR_Core
+The structure of the project is as follows:
+* CSharpSourceCode - The Visual Studio solution for developing the module's C# code
+* GUI
+* InkStories - The Ink Story markup file for content creators (this needs C# code in the CSharpSourceCode directory to back the functionalities)
+* ModuleData - The compiled code for Bannerlord to run the mod while debugging, also what's released to the public when the time comes
+* Prefabs
+* bin - More compiled code for Bannerlord to run the mod
+* music
+* SubModule.xml - Bannerlord module metadata
+* .git*, *.md - Git files and other documentation
