@@ -11,3 +11,4 @@
 ## Visual Studio
 ## MB2 Modding Tool
 ## Design Discussions
+* [Marriage Design Discussion](https://github.com/TheOldRealms/TOR_Core/wiki/Marriage-Design-Discussion)
