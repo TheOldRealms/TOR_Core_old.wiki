@@ -2,6 +2,7 @@
 1. [Introduction and Prerequisites](#introduction-and-prerequisites)
 2. [Basic Setup](#basic-setup)
 3. [Understanding the Repository Structure for TOR_Core](#understanding-the-repository-structure-for-tor_core)
+4. [References](#references)
 
 # Introduction and Prerequisites
 This tutorial assumes that you have the following for development:
@@ -42,3 +43,6 @@ The structure of the project is as follows:
 * music
 * SubModule.xml - Bannerlord module metadata
 * .git*, *.md - Git files and other documentation
+
+# References
+* [TaleWorld official documentation](https://moddocs.bannerlord.com/)
