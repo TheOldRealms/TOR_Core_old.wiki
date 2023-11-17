@@ -35,12 +35,12 @@ In Visual Studio, run TOR_Core/CSharpSourceCode/TOR_Core.sln in debug mode and e
 # Understanding the Repository Structure for TOR_Core
 The structure of the project is as follows:
 * CSharpSourceCode - The Visual Studio solution for developing the module's C# code
-* GUI
+* GUI - XML markup defining UI elements (brushes, layouts, etc.) and how they are laid out in-game
 * InkStories - The Ink Story markup file for content creators (this needs C# code in the CSharpSourceCode directory to back the functionalities)
 * ModuleData - XML data for Bannerlord to run the mod while debugging, also what's released to the public when the time comes
-* Prefabs
+* Prefabs - Game entity hierarchy definition
 * bin - Compiled code for Bannerlord to run the mod, also what's released to the public when the time comes
-* music
+* music - Music definitions
 * SubModule.xml - Bannerlord module metadata
 * .git*, *.md - Git files and other documentation
 
