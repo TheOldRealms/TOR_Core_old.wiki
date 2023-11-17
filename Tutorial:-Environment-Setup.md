@@ -1,8 +1,8 @@
 # How to setup TOW development environment
 
 ## Table of Content
-1. [Introduction and Prerequisites](#introduction)
-2. [Basic Setup](#basic)
+1. [Introduction and Prerequisites](#introduction-and-prerequisites)
+2. [Basic Setup](#basic-setup)
 
 ## Introduction and Prerequisites
 This tutorial assumes that you have the following for development:
