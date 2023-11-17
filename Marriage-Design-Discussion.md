@@ -7,6 +7,8 @@
 # Introduction
 This page is for an open academic discussion about designing marriage (and by default death/birth) mechanics regarding the world of TOR in Bannerlord. This currently has no targeted release as it is a very complex topic that can have game-breaking consequences with the introduction of new content. 
 
+Here is the current branch it is in: [wip_marriageMechanics](https://github.com/TheOldRealms/TOR_Core/tree/wip_marriageMechanics)
+
 # Basic assumptions
 Due to the complexity of the entire mechanics, the base mechanics should be recycled and have extra rules built on top of them. The main mechanics are so complicated that consequences will be missed if we start from scratch.
 
