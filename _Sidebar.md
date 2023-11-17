@@ -1,6 +1,6 @@
 # [Internal Documentation](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Internal-Documentation)
 ## Tutorials
-#### [How to setup TOR development environment](https://github.com/TheOldRealms/TOR_Core/wiki/How-to-setup-TOR-development-environment)
+#### [Basics of the TOR development environment](https://github.com/TheOldRealms/TOR_Core/wiki/Basics-of-the-TOR-development-environment)
 ## Armory
 ### XML
 #### [Handling XML files in the Module](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Handling-XML-Files-in-the-Code-Base)
