@@ -37,9 +37,9 @@ The structure of the project is as follows:
 * CSharpSourceCode - The Visual Studio solution for developing the module's C# code
 * GUI
 * InkStories - The Ink Story markup file for content creators (this needs C# code in the CSharpSourceCode directory to back the functionalities)
-* ModuleData - The compiled code for Bannerlord to run the mod while debugging, also what's released to the public when the time comes
+* ModuleData - XML data for Bannerlord to run the mod while debugging, also what's released to the public when the time comes
 * Prefabs
-* bin - More compiled code for Bannerlord to run the mod
+* bin - Compiled code for Bannerlord to run the mod, also what's released to the public when the time comes
 * music
 * SubModule.xml - Bannerlord module metadata
 * .git*, *.md - Git files and other documentation
