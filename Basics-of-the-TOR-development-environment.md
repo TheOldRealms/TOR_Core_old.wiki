@@ -26,6 +26,8 @@ The following repos will be required to run the local development environment:
 
 For further information on cloning a repository in GitHub, this tutorial will help: [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
+Once the repos are cloned, switch the branch to "development" for the latest working development branch.
+
 ## Test run the setup
 In Visual Studio, run TOR_Core/CSharpSourceCode/TOR_Core.sln in debug mode and ensure that the game loads with TOR mod fully working as if it were installed from official channels.
 
