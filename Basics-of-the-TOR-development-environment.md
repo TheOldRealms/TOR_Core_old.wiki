@@ -45,4 +45,4 @@ The structure of the project is as follows:
 * .git*, *.md - Git files and other documentation
 
 # References
-* [TaleWorld official documentation](https://moddocs.bannerlord.com/)
+* [Taleworlds official Bannerlord modding documentation](https://moddocs.bannerlord.com/)
