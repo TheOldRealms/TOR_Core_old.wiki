@@ -1,5 +1,6 @@
 # Table of Content
 1. [Introduction](#introduction)
+2. [References](#references)
 2. [Basic assumptions](#basic-assumptions)
 3. [Marriage considerations](#marriage-considerations)
 4. [Death considerations](#death-considerations)
@@ -8,6 +9,11 @@
 This page is for an open academic discussion about designing marriage (and by default death/birth) mechanics regarding the world of TOR in Bannerlord. This currently has no targeted release as it is a very complex topic that can have game-breaking consequences with the introduction of new content. 
 
 Here is the current branch it is in: [wip_marriageMechanics](https://github.com/TheOldRealms/TOR_Core/tree/wip_marriageMechanics)
+
+# References
+* [Marry Anyone](https://www.nexusmods.com/mountandblade2bannerlord/mods/1483)
+  * [GitHub code repository](https://github.com/RoGreat/MarryAnyone)
+* [Default marriage mechanics of Bannerlord](https://gamerempire.net/mount-and-blade-2-bannerlord-marriage-system-guide/)
 
 # Basic assumptions
 Due to the complexity of the entire mechanics, the base mechanics should be recycled and have extra rules built on top of them. The main mechanics are so complicated that consequences will be missed if we start from scratch.
