@@ -29,6 +29,7 @@ Constants should be named in full capital snake casing. E.g. MAX_ALLOWED_DAYS_IN
 ## Properties
 
 Properties should always be public and their naming should be in (upper) CamelCase. E.g. MyProperty
+
 The usage of public getters and private setters are encouraged instead of encapsulating a field. E.g. public bool DidSheSayYes { get; private set; }
 
 ## Methods
