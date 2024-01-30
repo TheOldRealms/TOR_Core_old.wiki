@@ -1,6 +1,7 @@
 # [Internal Documentation](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Internal-Documentation)
 ## Tutorials
 * [Basics of the TOR development environment](https://github.com/TheOldRealms/TOR_Core/wiki/Basics-of-the-TOR-development-environment)
+* [Naming conventions for code](https://github.com/TheOldRealms/TOR_Core/wiki/Naming-conventions-for-code)
 ## Armory
 ### XML
 * [Handling XML Files in the Code Base](https://github.com/TheOldRealms/TOR_Core/wiki/Handling-XML-Files-in-the-Code-Base)
