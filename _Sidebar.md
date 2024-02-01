@@ -4,9 +4,9 @@
 * [Naming conventions for code](https://github.com/TheOldRealms/TOR_Core/wiki/Naming-conventions-for-code)
 ## Campaign Mechanics
 ### Bandits and Outlaws
-#### Bandit density
+* Bandit density
 ### Diplomacy
-#### War and Peace
+* War and Peace
 ## Armory
 ### XML
 * [Handling XML Files in the Code Base](https://github.com/TheOldRealms/TOR_Core/wiki/Handling-XML-Files-in-the-Code-Base)
