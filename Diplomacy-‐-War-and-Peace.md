@@ -47,6 +47,7 @@ Factors in the Declaration of War score that specifically applies to Peace:
 * Right now we are stronger than the {ENEMY_KINGDOM_INFORMAL_NAME}. We should strike while we can.
 * We have been at peace too long. Our men grow restless.
 * The {ENEMY_KINGDOM_INFORMAL_NAME} have occupied our ancestral lands and they oppress our kinfolk.
+  * **NOTE:** The math doesn't actually know the history of ownership for these "ancestral lands"
 * The {ENEMY_KINGDOM_INFORMAL_NAME} have been acting aggressively. We should teach them a lesson.
 * The {ENEMY_KINGDOM_INFORMAL_NAME} will devour all of Calradia if we do not stop them.
 ### Peace
@@ -62,5 +63,10 @@ Factors in the Declaration of War score that specifically applies to Peace:
 * Our borders are far from those of the enemy. It is too arduous to pursue this war.
 
 # What TOR has added to the basic algorithm
+What TOR has added to both declaration of war and peace, alike but not equally, is the TOR Aggression Score.  Currently, the TOR Aggression Score only takes all heroes' religions into account.  We also apply some of the math we decompiled from the native formula and applied it to the TOR Aggression Score so that when it is added to the native score it doesn't end up either overwhelming the native score or get overwhelmed.
+
+## Aggression Score
+* Current TOR Aggression Score = Normalize(Religion Score) * Faction Strength * Faction Distance
+  * Normalize(x) = normalize score to 0.0 to 1.0. In the case of religion it's an average religious aggression of all heroes in an empire with 1.0 as the most zealous.
 
 # Configuration values in tor_config.xml
