@@ -6,7 +6,7 @@
 ### Bandits and Outlaws
 * Bandit density
 ### Diplomacy
-* [War and Peace](diplomacy-warAndPeace)
+* [War and Peace](https://github.com/TheOldRealms/TOR_Core/wiki/Diplomacy-%E2%80%90-War-and-Peace)
 ## Armory
 ### XML
 * [Handling XML Files in the Code Base](https://github.com/TheOldRealms/TOR_Core/wiki/Handling-XML-Files-in-the-Code-Base)
