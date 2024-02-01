@@ -20,7 +20,7 @@ The main factors that we were able to infer from the decompiled code that genera
   * From existing wars
   * Recovery from past wars
 * Leader trait (Mercy vs. Valor)
-* How many heroes from both factions are MIA (from either being either prisoners or recovering from defeat)
+* How many heroes from both factions are MIA (from being either prisoners or recovering from defeat)
 * Length of time elapsed since the last conflict between both factions
 
 Some minor factors for declaring war:
