@@ -70,3 +70,40 @@ What TOR has added to both declaration of war and peace, alike but not equally, 
   * Normalize(x) = normalize score to 0.0 to 1.0. In the case of religion it's an average religious aggression of all heroes in an empire with 1.0 as the most zealous.
 
 # Configuration values in tor_config.xml
+The content of tor_config.xml can be found in `{bannerlord_dir}\Modules\TOR_Core\ModuleData\tor_custom_xmls`.  It currently looks like:
+```xml
+<?xml version="1.0"?>
+<TORConfiguration 
+    FakeBannerFrequency="10"
+    NumberOfTroopsPerFormationWithStandard="1"
+    MaximumCustomResourceValue="5000"
+    NumberOfMaximumLooterPartiesEarly="200"
+    NumberOfMaximumLooterParties="400"
+    NumberOfMaximumLooterPartiesLate="600"
+    NumberOfMaximumBanditPartiesAroundEachHideout="24"
+    NumberOfMaximumBanditPartiesInEachHideout="3"
+    NumberOfInitialHideoutsAtEachBanditFaction="40"
+    NumberOfMaximumHideoutsAtEachBanditFaction="80"
+    MaximumNumberOfCareerPerkPoints="30"
+    DeclareWarScoreMultiplierTor="8"
+    DeclareWarScoreMultiplierNative="2"
+    DeclarePeaceMultiplier="3"
+/>
+```
+## Declaration of War
+The values used for the declaration of war are:
+* DeclareWarScoreMultiplierTor = a float multiplier to increase the value of TOR aggression for war
+* DeclareWarScoreMultiplierNative = a float multiplier to increase the value of the native war score
+
+### Formula:
+Final War Score = (DeclareWarScoreMultiplierTor * TOR Aggression Score) + (DeclareWarScoreMultiplierNative * Native War Score)
+
+## Declaration of Peace
+The values used for the declaration of war are:
+* (The above 2 scores for war)
+* DeclarePeaceMultiplier = a float divider to decrease the DeclareWarScoreMultiplierTor value that is applied to the TOR Aggression score
+
+**NOTE:** Since the native code intertwines the score of the Declaration of War and Peace, the formula reflects that relationship by reusing the same war multipliers in the peace formula. To help factions from running a holy crusade to the death, a divider is added to the TOR war multiplier to increase the likelihood of a declaration of peace.
+
+### Formula:
+Final Peace Score = (DeclareWarScoreMultiplierNative * Native Peace Score) - (TOR Aggression Score * DeclareWarScoreMultiplierTor / DeclarePeaceMultiplier)
