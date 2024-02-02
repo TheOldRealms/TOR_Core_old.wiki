@@ -28,7 +28,7 @@ Declaration of War score input parameters:
 * Faction 1 to compare
 * Faction 2 to compare
 * The clan to evaluate it with (the TOR algorithm ignores this)
-Output: text explaining the reason for war
+* Output: text explaining the reason for war
 
 The main factors that we were able to infer from the decompiled code that generates the war score are:
 * Faction strength
