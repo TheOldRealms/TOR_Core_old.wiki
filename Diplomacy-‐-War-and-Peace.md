@@ -1,3 +1,19 @@
+- [Introduction](#introduction)
+- [Basics on the native algorithm](#basics-on-the-native-algorithm)
+  - [Declaration of War](#declaration-of-war)
+  - [Declaration of Peace](#declaration-of-peace)
+  - [Reasons text:](#reasons-text)
+    - [War](#war)
+    - [Peace](#peace)
+- [What TOR has added to the basic algorithm](#what-tor-has-added-to-the-basic-algorithm)
+  - [Aggression Score](#aggression-score)
+- [Configuration values in tor\_config.xml](#configuration-values-in-tor_configxml)
+  - [Declaration of War](#declaration-of-war-1)
+    - [Formula:](#formula)
+  - [Declaration of Peace](#declaration-of-peace-1)
+    - [Formula:](#formula-1)
+
+# Introduction
 The purpose of this page is to explain the TOR modifications we made to the algorithm to declare war and also to declare peace.
 
 # Basics on the native algorithm
