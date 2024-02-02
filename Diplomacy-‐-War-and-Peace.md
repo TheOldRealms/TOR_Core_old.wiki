@@ -2,7 +2,7 @@
 - [Basics on the native algorithm](#basics-on-the-native-algorithm)
   - [Declaration of War](#declaration-of-war)
   - [Declaration of Peace](#declaration-of-peace)
-  - [Reasons text:](#reasons-text)
+  - [Reasons texts](#reasons-text)
     - [War](#war)
     - [Peace](#peace)
 - [What TOR has added to the basic algorithm](#what-tor-has-added-to-the-basic-algorithm)
@@ -54,7 +54,7 @@ Factors in the Declaration of War score that specifically applies to Peace:
 * "Envy Score" or "Top Dog Score", as in how prosperous the two sides are compared to the rest of the world
 * War fatigue
 
-## Reasons text:
+## Reasons texts
 ### War
 * We are paying too much tribute to the {ENEMY_KINGDOM_INFORMAL_NAME}.
 * It is a disgrace to keep paying tribute to the  {ENEMY_KINGDOM_INFORMAL_NAME}.
