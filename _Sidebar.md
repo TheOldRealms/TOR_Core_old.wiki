@@ -1,6 +1,6 @@
 # Internal Documentation
 ## Tutorials
-* [Basics of the TOR development environment](Tutorials/Basics-of-the-TOR-development-environment.md)
+* [Basics of the TOR development environment](Tutorials/Basics-of-the-TOR-development-environment)
 * [Naming conventions for code](Tutorials/Naming-conventions-for-code)
 
 ## Campaign Mechanics
