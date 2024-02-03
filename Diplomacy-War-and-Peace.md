@@ -2,7 +2,7 @@
 - [Basics on the native algorithm](#basics-on-the-native-algorithm)
   - [Declaration of War](#declaration-of-war)
   - [Declaration of Peace](#declaration-of-peace)
-  - [Reasons texts](#reasons-text)
+  - [Reasons texts](#reasons-texts)
     - [War](#war)
     - [Peace](#peace)
 - [What TOR has added to the basic algorithm](#what-tor-has-added-to-the-basic-algorithm)
@@ -79,6 +79,8 @@ Factors in the Declaration of War score that specifically applies to Peace:
 * Our borders are far from those of the enemy. It is too arduous to pursue this war.
 
 # What TOR has added to the basic algorithm
+Code for War and Peace modifications can be found in `TOR_Core\CSharpSourceCode\Models\TORDiplomacyModel.cs`
+
 What TOR has added to both declaration of war and peace, alike but not equally, is the TOR Aggression Score.  Currently, the TOR Aggression Score only takes all heroes' religions into account.  We also apply some of the math we decompiled from the native formula and applied it to the TOR Aggression Score so that when it is added to the native score it doesn't end up either overwhelming the native score or get overwhelmed.
 
 ## Aggression Score
