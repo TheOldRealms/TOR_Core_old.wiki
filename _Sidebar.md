@@ -4,7 +4,7 @@
 * [Naming conventions for code](Naming-conventions-for-code)
 ## Campaign Mechanics
 ### Bandits and Outlaws
-* [Bandit Density](Diplomacy-Bandit-Density.md)
+* [Bandit Density](Diplomacy-Bandit-Density)
 ### Diplomacy
 * [War and Peace](Diplomacy-War-and-Peace)
 ## Armory
