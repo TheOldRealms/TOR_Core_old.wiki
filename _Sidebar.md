@@ -1,6 +1,7 @@
 # [Internal Documentation](https://github.com/WarhammerTheOldWorld/TOW_Core/wiki/Internal-Documentation)
 ## Tutorials
 * [Basics of the TOR development environment](https://github.com/TheOldRealms/TOR_Core/wiki/Basics-of-the-TOR-development-environment)
+* [TEST](README.md)
 * [Naming conventions for code](https://github.com/TheOldRealms/TOR_Core/wiki/Naming-conventions-for-code)
 ## Campaign Mechanics
 ### Bandits and Outlaws
