@@ -2,6 +2,7 @@
 ## Tutorials
 * [Basics of the TOR development environment](Basics-of-the-TOR-development-environment)
 * [Naming conventions for code](Naming-conventions-for-code)
+* [String and localization ID nomenclature](String-and-localization-ID-nomenclature)
 ## Campaign Mechanics
 ### Bandits and Outlaws
 * [Bandit Density](Diplomacy-Bandit-Density)
